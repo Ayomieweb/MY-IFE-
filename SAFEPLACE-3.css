@@ -1,0 +1,103 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  min-height: 100vh;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+main{
+  padding: 58px;
+  margin: 28px 28px ;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border:  none;
+  background-color: rgba(0, 0, 0, 0.055);
+  backdrop-filter: blur(20px);
+  box-shadow: inset -3px -3px 3px rgba(0, 0, 0, 0.192) ;
+  border-radius:10px;
+  overflow: hidden;
+}
+
+fieldset{
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap:0.8rem;
+}
+h2{
+  font-size: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-shadow: 1px 1px 1px black;
+  margin-bottom: 8px;
+}
+input{
+  height: 40px;
+  border-radius: 20px;
+  background-color: transparent;
+  border: black solid 1px;
+  padding-inline: 15px 20px;
+  font-size: 15px;
+  font-family: 'Times New Roman', Times, serif;
+  outline: none;
+}
+
+
+button{
+  padding: 0.5rem 2.3rem;
+  background-color: black;
+  color: white;
+  border-radius: 20px;
+  border: none;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 16px;
+  transition:0.15s;
+  margin: 0;
+}
+button:hover{
+  transform: scale(1.1);
+  border: 2px dotted black;
+  background-color: transparent;
+  color: black;
+  font-weight: bold;
+}
+
+@media (max-width:768px) {
+ 
+    h2{
+  font-size: 20px;
+
+}
+
+input{
+  height: 40px;
+  border-radius: 20px;
+  padding-inline: 15px 20px;
+  font-size: 15px;
+  font-family: 'Times New Roman', Times, serif;
+  outline: none;
+}
+
+button{
+  padding: 0.5rem 2.3rem;
+  background-color: black;
+  color: white;
+  border-radius: 20px;
+  border: none;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 16px;
+  transition:0.15s;
+  margin-top: 15px;
+}
+  
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IFEMI💖</title>
+  <link rel="stylesheet" href="SAFEPLACE-3.css">
+</head>
+<body>
+  <main>
+
+      <fieldset>
+        <legend>Enter Your Name</legend>
+          <input type="text" placeholder="Your name" id="username">
+          <button onclick="login()">Enter</button>
+        
+      </fieldset>
+  </main>
+
+  <script>
+    function login(){
+        let name = document.getElementById("username").value;
+
+        if(name === "Ifeoluwa"){
+          window.location.href = "home.html";
+        }else{
+          alert("Wrong Name");
+        }
+    }
+
+    alert("enter your name to see what's inside")
+  </script>
+</body>
+</html>
